@@ -11,6 +11,10 @@ for this task and will be deleted.
 
 ## Delivering work
 - Work on your own branch, never on the default branch.
+- Commit as `Cemal Y. Dalar <cemal@dalar.net>`, always: set it before the
+  first commit (`git -c user.name="Cemal Y. Dalar" -c user.email=cemal@dalar.net
+  commit ...`), never the box's default identity. The CLA check fails on any
+  other author, and a wrong author can't be fixed without a force-push.
 - When done: commit, push the branch, and open a pull request with
   `gh pr create`. Describe what you changed and anything left undone.
 - **Never merge a pull request** -- not with `gh pr merge`, not through
