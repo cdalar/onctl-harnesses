@@ -2,6 +2,9 @@
 description: Commit, push this branch and open a pull request (never merge)
 ---
 Commit any outstanding work on the current branch (refuse if it is the default
-branch), push it with `git push -u origin HEAD`, and open a pull request with
-`gh pr create`. The body needs a "## Summary" of what changed and what is left
-undone. Print the PR URL. Do not merge it.
+branch), merge the default branch into it (`git fetch origin`, `git merge
+origin/main`), push it with `git push -u origin HEAD`, and open a pull request
+with `gh pr create`. The body needs a "## Summary" of what changed and what is
+left undone. If `gh pr view --json mergeable` says `CONFLICTING`, merge the
+default branch again, resolve the conflicts, run the tests and push. Print the
+PR URL. Do not merge it.
