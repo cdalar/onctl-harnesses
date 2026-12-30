@@ -41,6 +41,12 @@ for this task and will be deleted.
   changing the repository's settings. If the merge is refused, leave the
   pull request open and say why.
 - Never force-push, and never push to `main`/`master`.
+- When the pull request is merged, the task is finished: run
+  `~/.boxctl/bin/onctl-task-done`, once, as the last thing before your
+  final answer. It tells onctl's Board the task is done. Never run it while
+  the pull request is still open, when you stop to ask something, or when
+  you gave up on a check. A box without that command has nothing to tell:
+  carry on.
 - End with the pull request's URL and whether it is merged.
 
 ## Don't

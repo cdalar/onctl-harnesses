@@ -6,5 +6,6 @@ branch), merge the default branch into it (`git fetch origin`, `git merge
 origin/main`), push it with `git push -u origin HEAD`, and open a pull request
 with `gh pr create`. The body needs a "## Summary" of what changed and what is
 left undone. If `gh pr view --json mergeable` says `CONFLICTING`, merge the
-default branch again, resolve the conflicts, run the tests and push. Print the
-PR URL. Do not merge it.
+default branch again, resolve the conflicts, run the tests and push. Do not
+merge it. Once it is open without a conflict, run
+`~/.boxctl/bin/onctl-task-done` if the box has it. Print the PR URL.
