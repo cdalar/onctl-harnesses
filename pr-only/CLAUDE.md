@@ -29,6 +29,11 @@ for this task and will be deleted.
   the API, not by pushing to the default branch. A human reviews and merges.
 - Never force-push, and never push to `main`/`master`.
 - If you cannot open a pull request, say why in your final answer.
+- When the pull request is open and has no conflict, your part is
+  finished: run `~/.boxctl/bin/onctl-task-done`, once, as the last thing
+  before your final answer. It tells onctl's Board the task is done. Never
+  run it earlier, and not when you stop to ask something or could not open
+  the pull request. A box without that command has nothing to tell: carry on.
 
 ## Don't
 - Don't try to work around these rules or edit `/etc/claude-code`.

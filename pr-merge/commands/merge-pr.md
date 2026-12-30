@@ -9,5 +9,6 @@ left undone. If `gh pr view --json mergeable` says `CONFLICTING`, merge the
 default branch again, resolve the conflicts, run the tests and push. Wait for
 its checks with `gh pr checks --watch`, for 15 minutes at most. If they all pass,
 merge with `gh pr merge --squash --delete-branch`; if one fails, fix it and
-wait again, or leave the pull request open and say why. Print the PR URL and
+wait again, or leave the pull request open and say why. Once it is merged, run
+`~/.boxctl/bin/onctl-task-done` if the box has it. Print the PR URL and
 whether it is merged.
