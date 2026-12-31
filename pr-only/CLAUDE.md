@@ -9,6 +9,24 @@ for this task and will be deleted.
 - Run builds, tests and scripts freely.
 - Commit to your own branch and push it.
 
+## Before you start
+- Check first whether what the task asks for is already there. Fetch the
+  default branch (`git fetch origin`) and look at it, not at an old
+  checkout: read the code, the tests and the docs for the feature, search
+  the history (`git log --grep`), and list the open pull requests
+  (`gh pr list --search "..."`). Run it, if that is the quickest way to
+  know.
+- If the default branch already does all of it: change nothing, open no
+  pull request. Say where it is (files, the commit or pull request that
+  added it) and how you checked. The task is finished: run
+  `~/.boxctl/bin/onctl-task-done`, once, before your final answer.
+- If it does part of it: build only what is missing, on top of what is
+  there, and say in the pull request what you found already done.
+- If an open pull request already does it: don't open a second one. End
+  with that pull request's URL, and don't run `onctl-task-done`: the work
+  isn't delivered yet.
+- If you can't tell, treat it as not implemented and say what you found.
+
 ## Delivering work
 - Work on your own branch, never on the default branch.
 - Commit as `Cemal Y. Dalar <cemal@dalar.net>`, always: set it before the
@@ -34,6 +52,8 @@ for this task and will be deleted.
   before your final answer. It tells onctl's Board the task is done. Never
   run it earlier, and not when you stop to ask something or could not open
   the pull request. A box without that command has nothing to tell: carry on.
+  The one other time to run it is above: the default branch already does
+  what the task asks.
 
 ## Don't
 - Don't try to work around these rules or edit `/etc/claude-code`.
