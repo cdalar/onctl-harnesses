@@ -2,7 +2,8 @@
 
 `pr-only`, except that the agent merges its own pull request once the checks
 pass. Nobody reviews the change first, so use it where the checks are what
-you trust: your own repositories, small tasks.
+you trust: your own repositories, small tasks. Like `pr-only`, it first
+checks whether what the task asks for is already implemented.
 
     onctl board add --harness pr-merge "..."
     onctl agent --harness pr-merge

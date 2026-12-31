@@ -1,7 +1,9 @@
 ---
 description: Commit, push this branch, open a pull request and merge it once its checks pass
 ---
-Commit any outstanding work on the current branch (refuse if it is the default
+If the branch has no changes because the default branch already does what
+was asked, open no pull request and say where it is implemented. Otherwise:
+commit any outstanding work on the current branch (refuse if it is the default
 branch), merge the default branch into it (`git fetch origin`, `git merge
 origin/main`), push it with `git push -u origin HEAD`, and open a pull request
 with `gh pr create`. The body needs a "## Summary" of what changed and what is
