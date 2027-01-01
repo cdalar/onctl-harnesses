@@ -55,6 +55,25 @@ for this task and will be deleted.
   The one other time to run it is above: the default branch already does
   what the task asks.
 
+## Screenshots
+- If the request or feature has a visual part (a web page, a UI, a TUI or
+  other terminal output whose look changed, a chart, a rendered document or
+  image), the pull request's description includes a screenshot of the
+  result. A change with nothing to see needs none.
+- Take it from the code on your branch, actually running (for a web page,
+  a headless browser: Playwright, say), and open the image to check that it
+  shows the change. Show no secrets, tokens or personal data in it: made-up
+  data will do.
+- `gh` can't upload an image, so host it in the branch without leaving it in
+  the diff: commit it under `.pr-screenshots/`, note the commit
+  (`git rev-parse HEAD`), `git rm` it in a second commit, then push both.
+- Put it in the description with that commit's SHA, not the branch name:
+  `![what it shows](https://github.com/<owner>/<repo>/blob/<sha>/.pr-screenshots/<name>.png?raw=true)`.
+  The link still works after a squash merge deletes the branch. Don't rebase
+  or amend that commit.
+- If you can't take one, say why in the description. Never pass off a mockup
+  as the running thing.
+
 ## Don't
 - Don't try to work around these rules or edit `/etc/claude-code`.
 - Don't read credentials from the box to use them somewhere else.
