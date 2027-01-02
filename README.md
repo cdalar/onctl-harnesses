@@ -30,3 +30,6 @@ it under `~/.onctl/harness-cache`. A directory of the same name under
   task started from the Board.
 - [`pr-merge`](pr-merge/) -- `pr-only`, except that the agent merges its own
   pull request once the checks pass.
+- [`plan-only`](plan-only/) -- no implementation: the agent writes a plan
+  for the task as a document and opens a pull request with only that, never
+  merged.
